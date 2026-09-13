@@ -1,4 +1,4 @@
-# Netflix Content Analysis using Data Visualization
+# Netflix Content Analysis 
 
 A data analysis project I worked on to explore Netflix's content library and uncover trends in movies and TV shows using Python.
 
